@@ -64,8 +64,8 @@
     "eslint-plugin-unicorn": "^80.0.0",
     "eslint8": "npm:eslint@^8.57.1",
     "next": "^16.4.6",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "tsx": "^4.23.15"
   },
   "peerDependencies": {
