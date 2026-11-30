@@ -1465,7 +1465,7 @@ Extracted from `eslint-plugin-react-perf@3.4.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1489,7 +1489,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1513,7 +1513,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1537,7 +1537,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1561,7 +1561,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1585,7 +1585,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1609,7 +1609,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1633,7 +1633,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>23 rules successfully migrated</summary>
@@ -1657,7 +1657,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1674,7 +1674,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 ### `jsdoc/examples-and-default-expressions.json`
 
@@ -1682,7 +1682,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples-and-default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.0`.
+Extracted from `eslint-plugin-jsdoc@65.6.2`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1935,7 +1935,7 @@ Extracted from `@vitest/eslint-plugin@1.6.28`.
 "./node_modules/oxlint-config-presets/vue/recommended.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>2 rules successfully migrated</summary>
@@ -1963,7 +1963,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>2 rules successfully migrated</summary>
@@ -1991,7 +1991,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/essential.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>30 rules successfully migrated</summary>
@@ -2019,7 +2019,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/strongly-recommended.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>4 rules successfully migrated</summary>
@@ -2047,7 +2047,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/strongly-recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>4 rules successfully migrated</summary>
@@ -2075,7 +2075,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/vue2-essential.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>17 rules successfully migrated</summary>
@@ -2103,7 +2103,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/vue2-recommended.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>2 rules successfully migrated</summary>
@@ -2131,7 +2131,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/vue2-recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>2 rules successfully migrated</summary>
@@ -2159,7 +2159,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/vue2-strongly-recommended.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>4 rules successfully migrated</summary>
@@ -2187,7 +2187,7 @@ Extracted from `eslint-plugin-vue@10.12.1`.
 "./node_modules/oxlint-config-presets/vue/vue2-strongly-recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-vue@10.12.1`.
+Extracted from `eslint-plugin-vue@10.13.0`.
 
 <details>
 <summary>4 rules successfully migrated</summary>
