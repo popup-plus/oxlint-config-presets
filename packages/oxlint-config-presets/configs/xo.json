@@ -763,6 +763,7 @@
         "jsdoc/require-property-type": "error",
         "jsdoc/require-returns-description": "error",
         "jsdoc/require-returns-type": "error",
+        "jsdoc/require-template-description": "off",
         "jsdoc/require-throws-description": "off",
         "jsdoc/require-throws-type": "error",
         "jsdoc/require-yields": "error",

@@ -27,7 +27,7 @@
       "typescript": "npm:@typescript/typescript6@^6.0.2"
     },
     "patchedDependencies": {
-      "@oxlint/migrate@1.95.0": "patches/@oxlint__migrate@1.95.0.patch"
+      "@oxlint/migrate@1.96.0": "patches/@oxlint__migrate@1.96.0.patch"
     }
   }
 }
