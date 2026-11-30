@@ -141,6 +141,7 @@
     "jsdoc/require-returns": "warn",
     "jsdoc/require-returns-description": "off",
     "jsdoc/require-returns-type": "warn",
+    "jsdoc/require-template-description": "off",
     "jsdoc/require-throws-description": "off",
     "jsdoc/require-throws-type": "warn",
     "jsdoc/require-yields": "warn",
