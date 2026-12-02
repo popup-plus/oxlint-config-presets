@@ -1217,7 +1217,7 @@ Extracted from `eslint-plugin-import-x@4.18.1`.
 "./node_modules/oxlint-config-presets/next/recommended.json"
 ```
 
-Extracted from `eslint-config-next@16.4.6`.
+Extracted from `eslint-config-next@16.5.0`.
 
 <details>
 <summary>60 rules successfully migrated</summary>
@@ -1245,7 +1245,7 @@ Extracted from `eslint-config-next@16.4.6`.
 "./node_modules/oxlint-config-presets/next/core-web-vitals.json"
 ```
 
-Extracted from `eslint-config-next@16.4.6`.
+Extracted from `eslint-config-next@16.5.0`.
 
 <details>
 <summary>60 rules successfully migrated</summary>
@@ -1463,7 +1463,7 @@ Extracted from `eslint-plugin-react-perf@3.4.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1487,7 +1487,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1511,7 +1511,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1535,7 +1535,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1559,7 +1559,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1583,7 +1583,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1607,7 +1607,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1631,7 +1631,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>24 rules successfully migrated</summary>
@@ -1655,7 +1655,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1672,7 +1672,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/examples.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 ### `jsdoc/examples-and-default-expressions.json`
 
@@ -1680,7 +1680,7 @@ Extracted from `eslint-plugin-jsdoc@65.6.2`.
 "./node_modules/oxlint-config-presets/jsdoc/examples-and-default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.6.2`.
+Extracted from `eslint-plugin-jsdoc@65.6.3`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
