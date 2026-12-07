@@ -15,8 +15,8 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "tsrs": "7.1.0-rc.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
@@ -27,7 +27,7 @@
       "typescript": "npm:@typescript/typescript6@^6.0.2"
     },
     "patchedDependencies": {
-      "@oxlint/migrate@1.96.0": "patches/@oxlint__migrate@1.96.0.patch"
+      "@oxlint/migrate@1.97.0": "patches/@oxlint__migrate@1.97.0.patch"
     }
   }
 }
