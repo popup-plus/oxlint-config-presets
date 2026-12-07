@@ -751,8 +751,11 @@
           }
         ],
         "jsdoc/empty-tags": "error",
+        "jsdoc/no-bad-blocks": "error",
         "jsdoc/no-blank-blocks": "error",
+        "jsdoc/require-asterisk-prefix": ["error", "never"],
         "jsdoc/implements-on-classes": "error",
+        "jsdoc/require-hyphen-before-param-description": "off",
         "jsdoc/require-param": "error",
         "jsdoc/require-param-description": "error",
         "jsdoc/require-param-name": "error",
