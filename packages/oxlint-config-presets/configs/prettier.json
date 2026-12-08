@@ -1,10 +1,18 @@
 {
-  "plugins": ["unicorn"],
+  "plugins": ["unicorn", "vitest"],
   "rules": {
     "curly": "off",
     "no-unexpected-multiline": "off",
     "unicorn/empty-brace-spaces": "off",
     "unicorn/no-nested-ternary": "off",
-    "unicorn/number-literal-case": "off"
+    "unicorn/number-literal-case": "off",
+    "vitest/padding-around-after-all-blocks": "off",
+    "vitest/padding-around-after-each-blocks": "off",
+    "vitest/padding-around-all": "off",
+    "vitest/padding-around-before-all-blocks": "off",
+    "vitest/padding-around-before-each-blocks": "off",
+    "vitest/padding-around-describe-blocks": "off",
+    "vitest/padding-around-expect-groups": "off",
+    "vitest/padding-around-test-blocks": "off"
   }
 }
