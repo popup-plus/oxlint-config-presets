@@ -465,7 +465,7 @@ Extracted from `eslint-config-google@0.14.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/recommended.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>20 rules successfully migrated</summary>
@@ -480,7 +480,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/recommended-type-checked.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>47 rules successfully migrated</summary>
@@ -495,7 +495,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/strict.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>28 rules successfully migrated</summary>
@@ -510,7 +510,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/strict-type-checked.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>75 rules successfully migrated</summary>
@@ -525,7 +525,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/stylistic.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>13 rules successfully migrated</summary>
@@ -540,7 +540,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/stylistic-type-checked.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>21 rules successfully migrated</summary>
@@ -555,7 +555,7 @@ Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
 "./node_modules/oxlint-config-presets/@typescript-eslint/all.json"
 ```
 
-Extracted from `@typescript-eslint/eslint-plugin@8.74.0`.
+Extracted from `@typescript-eslint/eslint-plugin@8.75.0`.
 
 <details>
 <summary>129 rules successfully migrated</summary>
@@ -704,9 +704,9 @@ Extracted from `eslint-config-problems@10.0.1`.
 Extracted from `eslint-config-hardcore@50.1.0`.
 
 <details>
-<summary>300 rules successfully migrated</summary>
+<summary>308 rules successfully migrated</summary>
 
-`no-alert`, `no-array-constructor`, `no-bitwise`, `no-caller`, `no-case-declarations`, `no-class-assign`, `no-console`, `no-const-assign`, `no-constant-condition`, `no-continue`, `no-control-regex`, `no-debugger`, `no-delete-var`, `no-dupe-class-members`, `no-dupe-keys`, `no-duplicate-case`, `no-empty`, `no-empty-pattern`, `no-eq-null`, `no-eval`, `no-ex-assign`, `no-extend-native`, `no-extra-bind`, `no-fallthrough`, `no-func-assign`, `no-implied-eval`, `no-inner-declarations`, `no-invalid-regexp`, `no-iterator`, `no-label-var`, `no-labels`, `no-lone-blocks`, `no-lonely-if`, `no-loop-func`, `no-multi-str`, `no-global-assign`, `no-nested-ternary`, `no-new`, `no-new-func`, `no-object-constructor`, `no-new-wrappers`, `no-obj-calls`, `no-plusplus`, `no-proto`, `no-regex-spaces`, `no-script-url`, `no-self-compare`, `no-shadow-restricted-names`, `no-sparse-arrays`, `no-this-before-super`, `no-throw-literal`, `no-unreachable`, `no-use-before-define`, `no-useless-call`, `no-useless-concat`, `no-void`, `no-var`, `no-warning-comments`, `no-with`, `block-scoped-var`, `constructor-super`, `default-case`, `eqeqeq`, `guard-for-in`, `id-length`, `max-depth`, `max-nested-callbacks`, `max-params`, `max-statements`, `new-cap`, `object-shorthand`, `operator-assignment`, `prefer-const`, `prefer-spread`, `prefer-template`, `radix`, `require-yield`, `yoda`, `no-empty-function`, `no-new-native-nonconstructor`, `no-unmodified-loop-condition`, `prefer-rest-params`, `no-extra-label`, `no-unused-labels`, `no-useless-constructor`, `no-useless-escape`, `no-duplicate-imports`, `no-unsafe-finally`, `no-useless-computed-key`, `no-useless-rename`, `max-lines`, `no-template-curly-in-string`, `symbol-description`, `prefer-numeric-literals`, `no-useless-return`, `require-await`, `no-await-in-loop`, `no-multi-assign`, `prefer-promise-reject-errors`, `no-compare-neg-zero`, `for-direction`, `getter-return`, `max-classes-per-file`, `no-misleading-character-class`, `no-async-promise-executor`, `no-useless-catch`, `prefer-named-capture-group`, `no-redeclare`, `no-prototype-builtins`, `no-import-assign`, `default-param-last`, `no-constructor-return`, `no-dupe-else-if`, `no-setter-return`, `prefer-exponentiation-operator`, `prefer-object-spread`, `accessor-pairs`, `default-case-last`, `no-useless-backreference`, `no-loss-of-precision`, `no-promise-executor-return`, `no-unreachable-loop`, `no-nonoctal-decimal-escape`, `init-declarations`, `no-unused-private-class-members`, `no-constant-binary-expression`, `no-empty-static-block`, `no-magic-numbers`, `complexity`, `func-names`, `func-style`, `one-var`, `no-else-return`, `no-cond-assign`, `no-irregular-whitespace`, `valid-typeof`, `no-return-assign`, `no-self-assign`, `no-shadow`, `no-undef`, `no-underscore-dangle`, `no-unneeded-ternary`, `func-name-matching`, `use-isnan`, `no-param-reassign`, `no-unsafe-negation`, `grouped-accessor-pairs`, `no-implicit-globals`, `array-callback-return`, `no-extra-boolean-cast`, `no-unsafe-optional-chaining`, `no-unused-expressions`, `no-sequences`, `no-implicit-coercion`, `prefer-regex-literals`, `logical-assignment-operators`, `prefer-destructuring`, `no-restricted-globals`, `promise/param-names`, `promise/always-return`, `promise/no-return-wrap`, `promise/no-nesting`, `promise/no-promise-in-callback`, `promise/avoid-new`, `promise/no-callback-in-promise`, `promise/no-return-in-finally`, `promise/valid-params`, `promise/no-new-statics`, `promise/no-multiple-resolved`, `promise/spec-only`, `promise/prefer-catch`, `promise/catch-or-return`, `promise/prefer-await-to-then`, `import/default`, `import/namespace`, `import/no-absolute-path`, `import/no-webpack-loader-syntax`, `import/no-self-import`, `import/export`, `import/no-named-as-default`, `import/no-named-as-default-member`, `import/no-mutable-exports`, `import/unambiguous`, `import/no-amd`, `import/first`, `import/exports-last`, `import/no-namespace`, `import/max-dependencies`, `import/no-named-default`, `import/no-commonjs`, `import/no-empty-named-blocks`, `import/extensions`, `import/no-dynamic-require`, `import/no-anonymous-default-export`, `import/newline-after-import`, `import/no-duplicates`, `unicorn/custom-error-definition`, `unicorn/error-message`, `unicorn/escape-case`, `unicorn/new-for-builtins`, `unicorn/no-abusive-eslint-disable`, `unicorn/no-instanceof-array`, `unicorn/no-console-spaces`, `unicorn/no-hex-escape`, `unicorn/no-new-buffer`, `unicorn/no-unreadable-array-destructuring`, `unicorn/no-zero-fractions`, `unicorn/prefer-add-event-listener`, `unicorn/prefer-keyboard-event-key`, `unicorn/prefer-array-flat-map`, `unicorn/prefer-includes`, `unicorn/prefer-dom-node-append`, `unicorn/prefer-dom-node-remove`, `unicorn/prefer-query-selector`, `unicorn/prefer-string-starts-ends-with`, `unicorn/prefer-dom-node-text-content`, `unicorn/prefer-type-error`, `unicorn/throw-new-error`, `unicorn/consistent-function-scoping`, `unicorn/prefer-reflect-apply`, `unicorn/prefer-dom-node-dataset`, `unicorn/prefer-string-slice`, `unicorn/prefer-negative-index`, `unicorn/prefer-string-trim-start-end`, `unicorn/prefer-modern-dom-apis`, `unicorn/prefer-string-replace-all`, `unicorn/prefer-number-properties`, `unicorn/no-null`, `unicorn/prefer-optional-catch-binding`, `unicorn/no-object-as-default-parameter`, `unicorn/explicit-length-check`, `unicorn/prefer-math-trunc`, `unicorn/prefer-ternary`, `unicorn/numeric-separators-style`, `unicorn/catch-error-name`, `unicorn/no-lonely-if`, `unicorn/prefer-date-now`, `unicorn/prefer-array-some`, `unicorn/prefer-default-parameters`, `unicorn/no-new-array`, `unicorn/prefer-array-index-of`, `unicorn/prefer-regexp-test`, `unicorn/no-this-assignment`, `unicorn/no-static-only-class`, `unicorn/prefer-array-flat`, `unicorn/prefer-node-protocol`, `unicorn/prefer-module`, `unicorn/no-document-cookie`, `unicorn/require-array-join-separator`, `unicorn/require-number-to-fixed-digits-argument`, `unicorn/no-array-method-this-argument`, `unicorn/prefer-prototype-methods`, `unicorn/no-useless-length-check`, `unicorn/no-useless-spread`, `unicorn/no-useless-fallback-in-spread`, `unicorn/no-invalid-remove-event-listener`, `unicorn/no-empty-file`, `unicorn/prefer-code-point`, `unicorn/no-await-expression-member`, `unicorn/no-thenable`, `unicorn/no-useless-promise-resolve-reject`, `unicorn/relative-url-style`, `unicorn/text-encoding-identifier-case`, `unicorn/no-useless-switch-case`, `unicorn/prefer-modern-math-apis`, `unicorn/no-unreadable-iife`, `unicorn/prefer-native-coercion-functions`, `unicorn/prefer-top-level-await`, `unicorn/prefer-logical-operator-over-ternary`, `unicorn/prefer-event-target`, `unicorn/no-unnecessary-await`, `unicorn/switch-case-braces`, `unicorn/no-typeof-undefined`, `unicorn/prefer-set-size`, `unicorn/no-negated-condition`, `unicorn/prefer-at`, `unicorn/prefer-blob-reading-methods`, `unicorn/no-single-promise-in-promise-methods`, `unicorn/no-await-in-promise-methods`, `unicorn/no-anonymous-default-export`, `unicorn/consistent-empty-array-spread`, `unicorn/prefer-string-raw`, `unicorn/no-invalid-fetch-options`, `unicorn/no-magic-array-flat-depth`, `unicorn/prefer-structured-clone`, `unicorn/prefer-array-find`, `unicorn/no-negation-in-equality-check`, `unicorn/prefer-global-this`, `unicorn/prefer-math-min-max`, `unicorn/consistent-existence-index-check`, `unicorn/filename-case`, `unicorn/prefer-object-from-entries`, `curly`, `no-unexpected-multiline`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`, `arrow-body-style`, `typescript/dot-notation`, `typescript/consistent-return`
+`no-alert`, `no-array-constructor`, `no-bitwise`, `no-caller`, `no-case-declarations`, `no-class-assign`, `no-console`, `no-const-assign`, `no-constant-condition`, `no-continue`, `no-control-regex`, `no-debugger`, `no-delete-var`, `no-dupe-class-members`, `no-dupe-keys`, `no-duplicate-case`, `no-empty`, `no-empty-pattern`, `no-eq-null`, `no-eval`, `no-ex-assign`, `no-extend-native`, `no-extra-bind`, `no-fallthrough`, `no-func-assign`, `no-implied-eval`, `no-inner-declarations`, `no-invalid-regexp`, `no-iterator`, `no-label-var`, `no-labels`, `no-lone-blocks`, `no-lonely-if`, `no-loop-func`, `no-multi-str`, `no-global-assign`, `no-nested-ternary`, `no-new`, `no-new-func`, `no-object-constructor`, `no-new-wrappers`, `no-obj-calls`, `no-plusplus`, `no-proto`, `no-regex-spaces`, `no-script-url`, `no-self-compare`, `no-shadow-restricted-names`, `no-sparse-arrays`, `no-this-before-super`, `no-throw-literal`, `no-unreachable`, `no-use-before-define`, `no-useless-call`, `no-useless-concat`, `no-void`, `no-var`, `no-warning-comments`, `no-with`, `block-scoped-var`, `constructor-super`, `default-case`, `eqeqeq`, `guard-for-in`, `id-length`, `max-depth`, `max-nested-callbacks`, `max-params`, `max-statements`, `new-cap`, `object-shorthand`, `operator-assignment`, `prefer-const`, `prefer-spread`, `prefer-template`, `radix`, `require-yield`, `yoda`, `no-empty-function`, `no-new-native-nonconstructor`, `no-unmodified-loop-condition`, `prefer-rest-params`, `no-extra-label`, `no-unused-labels`, `no-useless-constructor`, `no-useless-escape`, `no-duplicate-imports`, `no-unsafe-finally`, `no-useless-computed-key`, `no-useless-rename`, `max-lines`, `no-template-curly-in-string`, `symbol-description`, `prefer-numeric-literals`, `no-useless-return`, `require-await`, `no-await-in-loop`, `no-multi-assign`, `prefer-promise-reject-errors`, `no-compare-neg-zero`, `for-direction`, `getter-return`, `max-classes-per-file`, `no-misleading-character-class`, `no-async-promise-executor`, `no-useless-catch`, `prefer-named-capture-group`, `no-redeclare`, `no-prototype-builtins`, `no-import-assign`, `default-param-last`, `no-constructor-return`, `no-dupe-else-if`, `no-setter-return`, `prefer-exponentiation-operator`, `prefer-object-spread`, `accessor-pairs`, `default-case-last`, `no-useless-backreference`, `no-loss-of-precision`, `no-promise-executor-return`, `no-unreachable-loop`, `no-nonoctal-decimal-escape`, `init-declarations`, `no-unused-private-class-members`, `no-constant-binary-expression`, `no-empty-static-block`, `no-magic-numbers`, `complexity`, `func-names`, `func-style`, `one-var`, `no-else-return`, `no-cond-assign`, `no-irregular-whitespace`, `valid-typeof`, `no-return-assign`, `no-self-assign`, `no-shadow`, `no-undef`, `no-underscore-dangle`, `no-unneeded-ternary`, `func-name-matching`, `use-isnan`, `no-param-reassign`, `no-unsafe-negation`, `grouped-accessor-pairs`, `no-implicit-globals`, `array-callback-return`, `no-extra-boolean-cast`, `no-unsafe-optional-chaining`, `no-unused-expressions`, `no-sequences`, `no-implicit-coercion`, `prefer-regex-literals`, `logical-assignment-operators`, `prefer-destructuring`, `no-restricted-globals`, `promise/param-names`, `promise/always-return`, `promise/no-return-wrap`, `promise/no-nesting`, `promise/no-promise-in-callback`, `promise/avoid-new`, `promise/no-callback-in-promise`, `promise/no-return-in-finally`, `promise/valid-params`, `promise/no-new-statics`, `promise/no-multiple-resolved`, `promise/spec-only`, `promise/prefer-catch`, `promise/catch-or-return`, `promise/prefer-await-to-then`, `import/default`, `import/namespace`, `import/no-absolute-path`, `import/no-webpack-loader-syntax`, `import/no-self-import`, `import/export`, `import/no-named-as-default`, `import/no-named-as-default-member`, `import/no-mutable-exports`, `import/unambiguous`, `import/no-amd`, `import/first`, `import/exports-last`, `import/no-namespace`, `import/max-dependencies`, `import/no-named-default`, `import/no-commonjs`, `import/no-empty-named-blocks`, `import/extensions`, `import/no-dynamic-require`, `import/no-anonymous-default-export`, `import/newline-after-import`, `import/no-duplicates`, `unicorn/custom-error-definition`, `unicorn/error-message`, `unicorn/escape-case`, `unicorn/new-for-builtins`, `unicorn/no-abusive-eslint-disable`, `unicorn/no-instanceof-array`, `unicorn/no-console-spaces`, `unicorn/no-hex-escape`, `unicorn/no-new-buffer`, `unicorn/no-unreadable-array-destructuring`, `unicorn/no-zero-fractions`, `unicorn/prefer-add-event-listener`, `unicorn/prefer-keyboard-event-key`, `unicorn/prefer-array-flat-map`, `unicorn/prefer-includes`, `unicorn/prefer-dom-node-append`, `unicorn/prefer-dom-node-remove`, `unicorn/prefer-query-selector`, `unicorn/prefer-string-starts-ends-with`, `unicorn/prefer-dom-node-text-content`, `unicorn/prefer-type-error`, `unicorn/throw-new-error`, `unicorn/consistent-function-scoping`, `unicorn/prefer-reflect-apply`, `unicorn/prefer-dom-node-dataset`, `unicorn/prefer-string-slice`, `unicorn/prefer-negative-index`, `unicorn/prefer-string-trim-start-end`, `unicorn/prefer-modern-dom-apis`, `unicorn/prefer-string-replace-all`, `unicorn/prefer-number-properties`, `unicorn/no-null`, `unicorn/prefer-optional-catch-binding`, `unicorn/no-object-as-default-parameter`, `unicorn/explicit-length-check`, `unicorn/prefer-math-trunc`, `unicorn/prefer-ternary`, `unicorn/numeric-separators-style`, `unicorn/catch-error-name`, `unicorn/no-lonely-if`, `unicorn/prefer-date-now`, `unicorn/prefer-array-some`, `unicorn/prefer-default-parameters`, `unicorn/no-new-array`, `unicorn/prefer-array-index-of`, `unicorn/prefer-regexp-test`, `unicorn/no-this-assignment`, `unicorn/no-static-only-class`, `unicorn/prefer-array-flat`, `unicorn/prefer-node-protocol`, `unicorn/prefer-module`, `unicorn/no-document-cookie`, `unicorn/require-array-join-separator`, `unicorn/require-number-to-fixed-digits-argument`, `unicorn/no-array-method-this-argument`, `unicorn/prefer-prototype-methods`, `unicorn/no-useless-length-check`, `unicorn/no-useless-spread`, `unicorn/no-useless-fallback-in-spread`, `unicorn/no-invalid-remove-event-listener`, `unicorn/no-empty-file`, `unicorn/prefer-code-point`, `unicorn/no-await-expression-member`, `unicorn/no-thenable`, `unicorn/no-useless-promise-resolve-reject`, `unicorn/relative-url-style`, `unicorn/text-encoding-identifier-case`, `unicorn/no-useless-switch-case`, `unicorn/prefer-modern-math-apis`, `unicorn/no-unreadable-iife`, `unicorn/prefer-native-coercion-functions`, `unicorn/prefer-top-level-await`, `unicorn/prefer-logical-operator-over-ternary`, `unicorn/prefer-event-target`, `unicorn/no-unnecessary-await`, `unicorn/switch-case-braces`, `unicorn/no-typeof-undefined`, `unicorn/prefer-set-size`, `unicorn/no-negated-condition`, `unicorn/prefer-at`, `unicorn/prefer-blob-reading-methods`, `unicorn/no-single-promise-in-promise-methods`, `unicorn/no-await-in-promise-methods`, `unicorn/no-anonymous-default-export`, `unicorn/consistent-empty-array-spread`, `unicorn/prefer-string-raw`, `unicorn/no-invalid-fetch-options`, `unicorn/no-magic-array-flat-depth`, `unicorn/prefer-structured-clone`, `unicorn/prefer-array-find`, `unicorn/no-negation-in-equality-check`, `unicorn/prefer-global-this`, `unicorn/prefer-math-min-max`, `unicorn/consistent-existence-index-check`, `unicorn/filename-case`, `unicorn/prefer-object-from-entries`, `curly`, `no-unexpected-multiline`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`, `vitest/padding-around-after-all-blocks`, `vitest/padding-around-after-each-blocks`, `vitest/padding-around-all`, `vitest/padding-around-before-all-blocks`, `vitest/padding-around-before-each-blocks`, `vitest/padding-around-describe-blocks`, `vitest/padding-around-expect-groups`, `vitest/padding-around-test-blocks`, `arrow-body-style`, `typescript/dot-notation`, `typescript/consistent-return`
 
 </details>
 
@@ -953,12 +953,12 @@ Extracted from `eslint-config-alloy@5.1.2`.
 "./node_modules/oxlint-config-presets/prettier.json"
 ```
 
-Extracted from `eslint-config-prettier@10.1.9`.
+Extracted from `eslint-config-prettier@10.2.0`.
 
 <details>
-<summary>5 rules successfully migrated</summary>
+<summary>13 rules successfully migrated</summary>
 
-`curly`, `no-unexpected-multiline`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`
+`curly`, `no-unexpected-multiline`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`, `vitest/padding-around-after-all-blocks`, `vitest/padding-around-after-each-blocks`, `vitest/padding-around-all`, `vitest/padding-around-before-all-blocks`, `vitest/padding-around-before-each-blocks`, `vitest/padding-around-describe-blocks`, `vitest/padding-around-expect-groups`, `vitest/padding-around-test-blocks`
 
 </details>
 
@@ -1217,7 +1217,7 @@ Extracted from `eslint-plugin-import-x@4.19.0`.
 "./node_modules/oxlint-config-presets/next/recommended.json"
 ```
 
-Extracted from `eslint-config-next@16.5.0`.
+Extracted from `eslint-config-next@16.5.1`.
 
 <details>
 <summary>60 rules successfully migrated</summary>
@@ -1245,7 +1245,7 @@ Extracted from `eslint-config-next@16.5.0`.
 "./node_modules/oxlint-config-presets/next/core-web-vitals.json"
 ```
 
-Extracted from `eslint-config-next@16.5.0`.
+Extracted from `eslint-config-next@16.5.1`.
 
 <details>
 <summary>60 rules successfully migrated</summary>
@@ -1463,7 +1463,7 @@ Extracted from `eslint-plugin-react-perf@3.4.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1487,7 +1487,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1511,7 +1511,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1535,7 +1535,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1559,7 +1559,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1583,7 +1583,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1607,7 +1607,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1631,7 +1631,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1655,7 +1655,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1672,7 +1672,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/examples.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 ### `jsdoc/examples-and-default-expressions.json`
 
@@ -1680,7 +1680,7 @@ Extracted from `eslint-plugin-jsdoc@65.7.3`.
 "./node_modules/oxlint-config-presets/jsdoc/examples-and-default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.7.3`.
+Extracted from `eslint-plugin-jsdoc@65.7.5`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
