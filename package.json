@@ -13,12 +13,12 @@
     "oxlint": "oxlint"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@typescript/native": "npm:typescript@^7.0.2",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "tsrs": "7.1.0-rc.3",
+    "tsrs": "7.1.0-rc.4",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "packageManager": "pnpm@10.29.3",
