@@ -635,14 +635,14 @@ Extracted from `@eslint/js@10.0.1`.
 "./node_modules/oxlint-config-presets/xo.json"
 ```
 
-Extracted from `eslint-config-xo@8.0.0`.
+Extracted from `eslint-config-xo@9.0.0`.
 
 <details>
-<summary>739 rules have no oxlint equivalent</summary>
+<summary>758 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/isolated-functions`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-top-level-side-effects`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`, `import-x/no-useless-path-segments`, `import-x/no-extraneous-dependencies`, `n/no-extraneous-import`, `n/no-unpublished-bin`, `n/file-extension-in-import`, `n/process-exit-as-throw`, `n/no-deprecated-api`, `n/prefer-global/buffer`, `n/prefer-global/console`, `n/prefer-global/crypto`, `n/prefer-global/process`, `n/prefer-global/text-decoder`, `n/prefer-global/text-encoder`, `n/prefer-global/timers`, `n/prefer-global/url-search-params`, `n/prefer-global/url`, `n/prefer-process-get-builtin-module`, `n/prefer-promises/dns`, `n/prefer-promises/fs`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `jsdoc/check-indentation`, `jsdoc/check-line-alignment`, `jsdoc/check-param-names`, `jsdoc/check-syntax`, `jsdoc/check-template-names`, `jsdoc/check-types`, `jsdoc/check-values`, `jsdoc/escape-inline-tags`, `jsdoc/multiline-blocks`, `jsdoc/no-blank-block-descriptions`, `jsdoc/no-multi-asterisks`, `jsdoc/tag-lines`, `jsdoc/imports-as-dependencies`, `jsdoc/informative-docs`, `jsdoc/reject-any-type`, `jsdoc/reject-function-type`, `jsdoc/valid-types`, `jsdoc/require-description`, `jsdoc/require-next-type`, `jsdoc/require-returns-check`, `jsdoc/require-yields-check`, `jsdoc/ts-method-signature-style`, `jsdoc/ts-no-empty-object-type`, `jsdoc/no-types`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-conflicting-constraints`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-empty-link-text`, `unicorn/no-javascript-url`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-conflicting-constraints`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/single-line-block-comment-style`, `@typescript-eslint/naming-convention`, `@typescript-eslint/no-unused-private-class-members`, `@typescript-eslint/naming-convention`
+`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/isolated-functions`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-magic-escape-sequences`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-top-level-side-effects`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unsafe-string-replacement`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-map-get`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-named-character-references`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-coercion`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`, `import-x/no-useless-path-segments`, `import-x/no-extraneous-dependencies`, `n/no-extraneous-import`, `n/no-unpublished-bin`, `n/file-extension-in-import`, `n/process-exit-as-throw`, `n/no-deprecated-api`, `n/prefer-global/buffer`, `n/prefer-global/console`, `n/prefer-global/crypto`, `n/prefer-global/process`, `n/prefer-global/text-decoder`, `n/prefer-global/text-encoder`, `n/prefer-global/timers`, `n/prefer-global/url-search-params`, `n/prefer-global/url`, `n/prefer-process-get-builtin-module`, `n/prefer-promises/dns`, `n/prefer-promises/fs`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`, `jsdoc/check-indentation`, `jsdoc/check-line-alignment`, `jsdoc/check-param-names`, `jsdoc/check-syntax`, `jsdoc/check-template-names`, `jsdoc/check-types`, `jsdoc/check-values`, `jsdoc/escape-inline-tags`, `jsdoc/multiline-blocks`, `jsdoc/no-blank-block-descriptions`, `jsdoc/no-multi-asterisks`, `jsdoc/tag-lines`, `jsdoc/imports-as-dependencies`, `jsdoc/informative-docs`, `jsdoc/reject-any-type`, `jsdoc/reject-function-type`, `jsdoc/valid-types`, `jsdoc/require-description`, `jsdoc/require-next-type`, `jsdoc/require-returns-check`, `jsdoc/require-yields-check`, `jsdoc/ts-method-signature-style`, `jsdoc/ts-no-empty-object-type`, `jsdoc/no-types`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-conflicting-constraints`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-empty-link-text`, `unicorn/no-javascript-url`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-conflicting-constraints`, `unicorn/no-leading-empty-lines`, `unicorn/no-loss-of-precision`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/single-line-block-comment-style`, `@typescript-eslint/naming-convention`, `@typescript-eslint/no-unused-private-class-members`, `@typescript-eslint/naming-convention`
 
 **Not portable to oxlint**
 
@@ -1463,7 +1463,7 @@ Extracted from `eslint-plugin-react-perf@3.4.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1487,7 +1487,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1511,7 +1511,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1535,7 +1535,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1559,7 +1559,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1583,7 +1583,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1607,7 +1607,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1631,7 +1631,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>27 rules successfully migrated</summary>
@@ -1655,7 +1655,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1672,7 +1672,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 ### `jsdoc/examples-and-default-expressions.json`
 
@@ -1680,7 +1680,7 @@ Extracted from `eslint-plugin-jsdoc@65.8.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples-and-default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.8.0`.
+Extracted from `eslint-plugin-jsdoc@65.8.2`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -2209,7 +2209,7 @@ Extracted from `eslint-plugin-vue@10.13.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>139 rules successfully migrated</summary>
@@ -2219,11 +2219,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>207 rules have no oxlint equivalent</summary>
+<summary>212 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/isolated-functions`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-this-outside-of-class`, `unicorn/no-top-level-assignment-in-function`, `unicorn/no-top-level-side-effects`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-for-of-expression`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unsafe-string-replacement`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`
+`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/isolated-functions`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-magic-escape-sequences`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-this-outside-of-class`, `unicorn/no-top-level-assignment-in-function`, `unicorn/no-top-level-side-effects`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-for-of-expression`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unsafe-string-replacement`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-map-get`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-named-character-references`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-coercion`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`
 
 **Not portable to oxlint**
 
@@ -2237,7 +2237,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-css.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>9 rules successfully migrated</summary>
@@ -2247,11 +2247,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>11 rules have no oxlint equivalent</summary>
+<summary>13 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-conflicting-constraints`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/single-line-block-comment-style`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-conflicting-constraints`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/single-line-block-comment-style`
 
 **Not portable to oxlint**
 
@@ -2265,7 +2265,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-html.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>5 rules successfully migrated</summary>
@@ -2275,11 +2275,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>8 rules have no oxlint equivalent</summary>
+<summary>9 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-conflicting-constraints`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-integrity`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-conflicting-constraints`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-integrity`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`
 
 </details>
 
@@ -2289,7 +2289,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-json.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>7 rules successfully migrated</summary>
@@ -2299,11 +2299,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>10 rules have no oxlint equivalent</summary>
+<summary>12 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`
 
 </details>
 
@@ -2313,7 +2313,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-markdown.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>4 rules successfully migrated</summary>
@@ -2323,11 +2323,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>5 rules have no oxlint equivalent</summary>
+<summary>6 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-empty-link-text`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`
+`unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-empty-link-text`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`
 
 </details>
 
@@ -2337,7 +2337,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-soml.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>7 rules successfully migrated</summary>
@@ -2347,11 +2347,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>10 rules have no oxlint equivalent</summary>
+<summary>12 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`, `unicorn/single-line-block-comment-style`
 
 </details>
 
@@ -2361,7 +2361,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-toml.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>8 rules successfully migrated</summary>
@@ -2371,11 +2371,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>7 rules have no oxlint equivalent</summary>
+<summary>8 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-short-escape-sequences`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`, `unicorn/prefer-short-escape-sequences`
 
 </details>
 
@@ -2385,7 +2385,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/recommended-yaml.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>7 rules successfully migrated</summary>
@@ -2395,11 +2395,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>5 rules have no oxlint equivalent</summary>
+<summary>6 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`
+`unicorn/consistent-compound-words`, `unicorn/expiring-todo-comments`, `unicorn/name-replacements`, `unicorn/no-leading-empty-lines`, `unicorn/prefer-https`, `unicorn/prefer-named-character-references`
 
 </details>
 
@@ -2409,7 +2409,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/all.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>140 rules successfully migrated</summary>
@@ -2419,11 +2419,11 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 </details>
 
 <details>
-<summary>236 rules have no oxlint equivalent</summary>
+<summary>243 rules have no oxlint equivalent</summary>
 
 **Not yet implemented in oxlint**
 
-`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/comment-content`, `unicorn/consistent-arrow-return-style`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-destructuring`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-function-style`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/id-match`, `unicorn/isolated-functions`, `unicorn/iteration-fallback-style`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-front-mutation`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-async-promise-finally`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-keyword-prefix`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-manually-wrapped-comments`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-repeated-call-wrappers`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-this-outside-of-class`, `unicorn/no-top-level-assignment-in-function`, `unicorn/no-top-level-side-effects`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-default-arguments`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-for-of-expression`, `unicorn/no-unreadable-new-expression`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-dom-html`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unsafe-string-replacement`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-unused-properties`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dispose`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-error-is-error`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-concat`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-json-import`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-escape`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-arrow-method`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-uint8array-base64`, `unicorn/prefer-uint8array-hex`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`, `unicorn/string-content`, `unicorn/try-complexity`
+`unicorn/better-dom-traversing`, `unicorn/class-reference-in-static-methods`, `unicorn/comment-content`, `unicorn/consistent-arrow-return-style`, `unicorn/consistent-boolean-name`, `unicorn/consistent-compound-words`, `unicorn/consistent-conditional-object-spread`, `unicorn/consistent-destructuring`, `unicorn/consistent-export-decorator-position`, `unicorn/consistent-function-style`, `unicorn/consistent-json-file-read`, `unicorn/consistent-optional-chaining`, `unicorn/consistent-tuple-labels`, `unicorn/default-export-style`, `unicorn/expiring-todo-comments`, `unicorn/id-match`, `unicorn/isolated-functions`, `unicorn/iteration-fallback-style`, `unicorn/logical-assignment-operators`, `unicorn/name-replacements`, `unicorn/no-adjacent-block-comments`, `unicorn/no-array-concat-in-loop`, `unicorn/no-array-from-fill`, `unicorn/no-array-front-mutation`, `unicorn/no-array-sort-for-min-max`, `unicorn/no-array-splice`, `unicorn/no-asterisk-prefix-in-documentation-comments`, `unicorn/no-async-iterator-callback`, `unicorn/no-async-promise-finally`, `unicorn/no-blob-to-file`, `unicorn/no-break-in-nested-loop`, `unicorn/no-canvas-to-image`, `unicorn/no-caught-error-message-rewrite`, `unicorn/no-computed-property-existence-check`, `unicorn/no-conflicting-constraints`, `unicorn/no-confusing-array-splice`, `unicorn/no-declarations-before-early-exit`, `unicorn/no-duplicate-if-branches`, `unicorn/no-duplicate-logical-operands`, `unicorn/no-duplicate-loops`, `unicorn/no-duplicate-set-values`, `unicorn/no-error-property-assignment`, `unicorn/no-exports-in-scripts`, `unicorn/no-global-object-property-assignment`, `unicorn/no-impossible-length-comparison`, `unicorn/no-incomplete-accessor-override`, `unicorn/no-incorrect-query-selector`, `unicorn/no-incorrect-template-string-interpolation`, `unicorn/no-ineffective-csp-directives`, `unicorn/no-invalid-boolean-attribute-value`, `unicorn/no-invalid-dom-token`, `unicorn/no-invalid-file-input-accept`, `unicorn/no-invalid-integrity`, `unicorn/no-invalid-intl-options`, `unicorn/no-invalid-property-descriptor`, `unicorn/no-invalid-response-options`, `unicorn/no-invalid-style-set-property`, `unicorn/no-invalid-temporal-arithmetic`, `unicorn/no-invalid-url-protocol-comparison`, `unicorn/no-invalid-well-known-symbol-methods`, `unicorn/no-keyword-prefix`, `unicorn/no-late-current-target-access`, `unicorn/no-late-event-control`, `unicorn/no-leading-empty-lines`, `unicorn/no-loop-iterable-mutation`, `unicorn/no-magic-escape-sequences`, `unicorn/no-manually-wrapped-comments`, `unicorn/no-mismatched-map-key`, `unicorn/no-multiple-promise-resolver-calls`, `unicorn/no-negated-array-predicate`, `unicorn/no-negated-comparison`, `unicorn/no-object-methods-with-collections`, `unicorn/no-optional-chaining-on-undeclared-variable`, `unicorn/no-prevent-default-in-passive-listener`, `unicorn/no-redundant-comparison`, `unicorn/no-repeated-call-wrappers`, `unicorn/no-return-array-push`, `unicorn/no-selector-as-dom-name`, `unicorn/no-subtraction-comparison`, `unicorn/no-this-outside-of-class`, `unicorn/no-top-level-assignment-in-function`, `unicorn/no-top-level-side-effects`, `unicorn/no-two-element-array-literal-loop`, `unicorn/no-uncalled-method`, `unicorn/no-unnecessary-array-flat-map`, `unicorn/no-unnecessary-default-arguments`, `unicorn/no-unnecessary-fetch-options`, `unicorn/no-unnecessary-global-this`, `unicorn/no-unnecessary-nested-ternary`, `unicorn/no-unnecessary-parameters`, `unicorn/no-unnecessary-polyfills`, `unicorn/no-unnecessary-splice`, `unicorn/no-unnecessary-string-trim`, `unicorn/no-unreadable-for-of-expression`, `unicorn/no-unreadable-new-expression`, `unicorn/no-unreadable-object-destructuring`, `unicorn/no-unsafe-buffer-conversion`, `unicorn/no-unsafe-dom-html`, `unicorn/no-unsafe-json-serialization`, `unicorn/no-unsafe-property-key`, `unicorn/no-unsafe-sqlite-interpolation`, `unicorn/no-unsafe-string-replacement`, `unicorn/no-unused-builtin-method-return`, `unicorn/no-unused-iterator-helper`, `unicorn/no-unused-properties`, `unicorn/no-url-in-search-params`, `unicorn/no-useless-boolean-cast`, `unicorn/no-useless-compound-assignment`, `unicorn/no-useless-continue`, `unicorn/no-useless-delete-check`, `unicorn/no-useless-else`, `unicorn/no-useless-logical-operand`, `unicorn/no-useless-override`, `unicorn/no-useless-re-export`, `unicorn/no-useless-recursion`, `unicorn/no-useless-set-construction`, `unicorn/no-using-resource-escape`, `unicorn/no-xor-as-exponentiation`, `unicorn/operator-assignment`, `unicorn/prefer-abort-signal-any`, `unicorn/prefer-abort-signal-timeout`, `unicorn/prefer-add-event-listener-options`, `unicorn/prefer-aggregate-error`, `unicorn/prefer-array-from-async`, `unicorn/prefer-array-from-map`, `unicorn/prefer-array-from-range`, `unicorn/prefer-array-iterable-methods`, `unicorn/prefer-array-last-methods`, `unicorn/prefer-array-slice`, `unicorn/prefer-await`, `unicorn/prefer-block-statement-over-iife`, `unicorn/prefer-boolean-return`, `unicorn/prefer-combined-guards`, `unicorn/prefer-continue`, `unicorn/prefer-direct-iteration`, `unicorn/prefer-dispose`, `unicorn/prefer-dom-node-html-methods`, `unicorn/prefer-dom-node-replace-children`, `unicorn/prefer-early-return`, `unicorn/prefer-else-if`, `unicorn/prefer-error-is-error`, `unicorn/prefer-escaped-irregular-whitespace`, `unicorn/prefer-flat-math-min-max`, `unicorn/prefer-get-or-insert-computed`, `unicorn/prefer-global-number-constants`, `unicorn/prefer-group-by`, `unicorn/prefer-has-check`, `unicorn/prefer-hoisting-branch-code`, `unicorn/prefer-https`, `unicorn/prefer-identifier-import-export-specifiers`, `unicorn/prefer-includes-over-repeated-comparisons`, `unicorn/prefer-iterable-in-constructor`, `unicorn/prefer-iterator-concat`, `unicorn/prefer-iterator-helpers`, `unicorn/prefer-iterator-to-array`, `unicorn/prefer-iterator-to-array-at-end`, `unicorn/prefer-iterator-zip`, `unicorn/prefer-json-import`, `unicorn/prefer-literal-ascii`, `unicorn/prefer-location-assign`, `unicorn/prefer-map-from-entries`, `unicorn/prefer-map-get`, `unicorn/prefer-math-abs`, `unicorn/prefer-minimal-ternary`, `unicorn/prefer-named-character-references`, `unicorn/prefer-number-is-safe-integer`, `unicorn/prefer-object-define-properties`, `unicorn/prefer-object-destructuring-defaults`, `unicorn/prefer-object-iterable-methods`, `unicorn/prefer-observer-apis`, `unicorn/prefer-options-parameter`, `unicorn/prefer-path2d`, `unicorn/prefer-private-class-fields`, `unicorn/prefer-promise-static-methods`, `unicorn/prefer-promise-try`, `unicorn/prefer-promise-with-resolvers`, `unicorn/prefer-queue-microtask`, `unicorn/prefer-regexp-escape`, `unicorn/prefer-regexp-exec`, `unicorn/prefer-scoped-selector`, `unicorn/prefer-set-methods`, `unicorn/prefer-short-arrow-method`, `unicorn/prefer-short-escape-sequences`, `unicorn/prefer-simple-condition-first`, `unicorn/prefer-simple-sort-comparator`, `unicorn/prefer-simplified-conditions`, `unicorn/prefer-single-array-predicate`, `unicorn/prefer-single-object-destructuring`, `unicorn/prefer-single-replace`, `unicorn/prefer-smaller-scope`, `unicorn/prefer-split-limit`, `unicorn/prefer-string-coercion`, `unicorn/prefer-string-match-all`, `unicorn/prefer-string-pad-start-end`, `unicorn/prefer-string-repeat`, `unicorn/prefer-switch`, `unicorn/prefer-temporal`, `unicorn/prefer-temporal-conversion`, `unicorn/prefer-then-catch`, `unicorn/prefer-toggle-attribute`, `unicorn/prefer-type-literal-last`, `unicorn/prefer-uint8array-base64`, `unicorn/prefer-uint8array-hex`, `unicorn/prefer-unary-minus`, `unicorn/prefer-url-can-parse`, `unicorn/prefer-url-href`, `unicorn/prefer-url-search-parameters`, `unicorn/prefer-while-loop-condition`, `unicorn/require-css-escape`, `unicorn/require-passive-events`, `unicorn/require-spread-parentheses`, `unicorn/require-text-decoder-streaming`, `unicorn/single-line-block-comment-style`, `unicorn/string-content`, `unicorn/try-complexity`
 
 **Not portable to oxlint**
 
@@ -2437,7 +2437,7 @@ Extracted from `eslint-plugin-unicorn@80.0.0`.
 "./node_modules/oxlint-config-presets/unicorn/unopinionated.json"
 ```
 
-Extracted from `eslint-plugin-unicorn@80.0.0`.
+Extracted from `eslint-plugin-unicorn@81.0.2`.
 
 <details>
 <summary>137 rules successfully migrated</summary>
