@@ -875,7 +875,7 @@
         "no-throw-literal": "off",
         "no-constant-condition": "error",
         "no-unused-expressions": "error",
-        "no-unused-private-class-members": "off",
+        "no-unused-private-class-members": "error",
         "no-unused-vars": "off",
         "no-useless-constructor": "error",
         "prefer-promise-reject-errors": "off",
