@@ -1,6 +1,6 @@
 {
   "name": "oxlint-config-presets",
-  "version": "0.1.38",
+  "version": "0.1.39",
   "description": "Oxlint configurations ported from popular ESLint styleguides",
   "keywords": [
     "config",
