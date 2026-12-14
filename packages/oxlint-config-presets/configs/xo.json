@@ -99,7 +99,7 @@
         "unicorn/prefer-event-target": "error",
         "unicorn/prefer-export-from": "error",
         "unicorn/prefer-global-this": "error",
-        "unicorn/prefer-import-meta-properties": "off",
+        "unicorn/prefer-import-meta-properties": "error",
         "unicorn/prefer-includes": "error",
         "unicorn/prefer-keyboard-event-key": "error",
         "unicorn/prefer-logical-operator-over-ternary": "error",
@@ -825,7 +825,7 @@
     {
       "files": ["**/*.md"],
       "rules": {
-        "unicorn/filename-case": "off",
+        "unicorn/filename-case": "error",
         "unicorn/no-abusive-eslint-disable": "error",
         "unicorn/no-empty-file": [
           "error",
@@ -859,7 +859,6 @@
         "no-array-constructor": "error",
         "no-dupe-class-members": "error",
         "no-empty-function": "error",
-        "unicorn/no-useless-undefined": "off",
         "no-void": [
           "error",
           {
@@ -926,10 +925,6 @@
               "object": {
                 "message": "The `object` type is hard to use. Use `Record<string, unknown>` instead. See: https://github.com/typescript-eslint/typescript-eslint/pull/848",
                 "fixWith": "Record<string, unknown>"
-              },
-              "null": {
-                "message": "Use `undefined` instead. See: https://github.com/sindresorhus/meta/issues/7",
-                "suggest": ["undefined"]
               },
               "Buffer": {
                 "message": "Use Uint8Array instead. See: https://sindresorhus.com/blog/goodbye-nodejs-buffer",
@@ -1130,7 +1125,7 @@
         ],
         "typescript/use-unknown-in-catch-callback-variable": "error"
       },
-      "plugins": ["typescript", "unicorn", "import"]
+      "plugins": ["typescript", "import", "unicorn"]
     },
     {
       "files": ["**/*.d.ts"],
