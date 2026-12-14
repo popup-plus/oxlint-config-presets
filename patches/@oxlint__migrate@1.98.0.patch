@@ -1,7 +1,7 @@
-diff --git a/dist/src-tWhOhMDE.mjs b/dist/src-tWhOhMDE.mjs
-index 2a3f8e8b0bb7425d70d9539248c001b177dcef52..bf67c2e620efade7e63487e386053378c29ca15c 100644
---- a/dist/src-tWhOhMDE.mjs
-+++ b/dist/src-tWhOhMDE.mjs
+diff --git a/dist/src-BESb4iLv.mjs b/dist/src-BESb4iLv.mjs
+index 0e900172a28d2c9c51a3e36a39bd13a74d919591..9d02fa7b4c214186327cd41cb1ba1584389c9359 100644
+--- a/dist/src-BESb4iLv.mjs
++++ b/dist/src-BESb4iLv.mjs
 @@ -1,4 +1,6 @@
  import globals from "globals";
 +import { readFileSync } from "node:fs";
@@ -27,7 +27,7 @@ index 2a3f8e8b0bb7425d70d9539248c001b177dcef52..bf67c2e620efade7e63487e386053378
  	for (const [prefix, plugin] of Object.entries(rulesPrefixesForPlugins)) if (prefix !== plugin && rule.startsWith(`${prefix}/`)) return `${plugin}/${rule.slice(prefix.length + 1)}`;
  	return rule;
  }
-@@ -2072,6 +2077,12 @@ const replaceRulePrefix = (config, oldPrefix, newPrefix) => {
+@@ -2077,6 +2082,12 @@ const replaceRulePrefix = (config, oldPrefix, newPrefix) => {
  * extend core ESLint rules have already been stripped of their prefix.
  */
  const replaceCanonicalPluginPrefixes = (config) => {
@@ -40,7 +40,7 @@ index 2a3f8e8b0bb7425d70d9539248c001b177dcef52..bf67c2e620efade7e63487e386053378
  	for (const [prefix, plugin] of Object.entries(rulesPrefixesForPlugins)) if (prefix !== plugin) replaceRulePrefix(config, prefix, plugin);
  };
  // src/cleanup.ts
-@@ -2136,7 +2147,6 @@ const cleanUpOxlintConfig = (config) => {
+@@ -2141,7 +2152,6 @@ const cleanUpOxlintConfig = (config) => {
  	}
  	if (!("files" in config)) {
  		cleanUpUselessOverridesEntries(config);
