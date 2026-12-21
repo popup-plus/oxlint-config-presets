@@ -39,8 +39,8 @@
     "@eslint/js": "^10.0.1",
     "@oxlint/migrate": "^1.98.0",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "^10.17.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-airbnb-base": "^15.0.0",
@@ -64,8 +64,8 @@
     "eslint-plugin-unicorn": "^81.0.2",
     "eslint8": "npm:eslint@^8.57.1",
     "next": "^16.5.3",
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "tsx": "^4.23.16"
   },
   "peerDependencies": {
