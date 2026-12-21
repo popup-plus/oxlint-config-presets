@@ -185,7 +185,7 @@ Presets that include type-aware rules (such as the `*-type-checked` presets, `ai
   - all `unicorn/all.json`
   - unopinionated `unicorn/unopinionated.json`
 
-Generated with `@oxlint/migrate@1.98.0`.
+Generated with `@oxlint/migrate@1.99.0`.
 
 ### `airbnb.json`
 

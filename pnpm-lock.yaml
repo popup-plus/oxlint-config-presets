@@ -8,9 +8,9 @@ overrides:
   typescript: npm:@typescript/typescript6@^6.0.2
 
 patchedDependencies:
-  '@oxlint/migrate@1.98.0':
+  '@oxlint/migrate@1.99.0':
     hash: d4e90cf3afe4616f5becf025d4031102a06e2ef3958689ba3df8a66214f30386
-    path: patches/@oxlint__migrate@1.98.0.patch
+    path: patches/@oxlint__migrate@1.99.0.patch
 
 importers:
 
@@ -42,13 +42,13 @@ importers:
     devDependencies:
       '@antfu/eslint-config':
         specifier: ^10.0.0
-        version: 10.0.0(@next/eslint-plugin-next@16.5.3(eslint@10.17.0))(@typescript-eslint/typescript-estree@8.77.0(@typescript/typescript6@6.0.2)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.40)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.17.0))(eslint-plugin-react-refresh@0.5.8(eslint@10.17.0))(eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.0))(eslint@10.17.0)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(tsrs@7.1.0)(typescript@7.1.2)
+        version: 10.0.0(@next/eslint-plugin-next@16.5.3(eslint@10.17.0))(@typescript-eslint/typescript-estree@8.77.0(@typescript/typescript6@6.0.2)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.40)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.17.0))(eslint-plugin-react-refresh@0.5.8(eslint@10.17.0))(eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.1))(eslint@10.17.0)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(tsrs@7.1.0)(typescript@7.1.2)
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0)
       '@oxlint/migrate':
-        specifier: ^1.98.0
-        version: 1.98.0(patch_hash=d4e90cf3afe4616f5becf025d4031102a06e2ef3958689ba3df8a66214f30386)
+        specifier: ^1.99.0
+        version: 1.99.0(patch_hash=d4e90cf3afe4616f5becf025d4031102a06e2ef3958689ba3df8a66214f30386)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -78,7 +78,7 @@ importers:
         version: 0.14.0(eslint@10.17.0)
       eslint-config-hardcore:
         specifier: ^50.1.0
-        version: 50.1.0(f7fbf7592616329d3e73439d4938c07c)
+        version: 50.1.0(076d43846a74963a8b4fce9dbc148fa2)
       eslint-config-next:
         specifier: ^16.5.3
         version: 16.5.3(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(eslint-plugin-import-x@4.20.4(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(eslint-import-resolver-node@0.3.10)(eslint@10.17.0))(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)
@@ -1647,8 +1647,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@oxlint/migrate@1.98.0':
-    resolution: {integrity: sha512-T+ipP3YSzcLPiCLBUtW1fupcHtvtvvBFngc48J/oT23vVN1FVcjNvWZvt6MLXXqNs6cSlTB4KqJi9sMzRVGAVA==}
+  '@oxlint/migrate@1.99.0':
+    resolution: {integrity: sha512-o6OlKNDSeLDL/Uh74uTx43DdsdFbnaKqI01YtnbuAKYB3woh3s5GTjWC9udpnUgI18aXTbtyCswgq7iz3xqQqA==}
     hasBin: true
 
   '@phenomnomnominal/tsquery@5.0.1':
@@ -5500,8 +5500,8 @@ packages:
     resolution: {integrity: sha512-ob/2LcVVaVGCYN+r14cnwnoDPUufjiYgSqRhiFD0Q1iI4Odora5RE8Iv1D24hAz5oMophRGkGz+yuvQmmUMnMw==}
     engines: {node: '>=18'}
 
-  globals@17.15.0:
-    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
+  globals@17.15.1:
+    resolution: {integrity: sha512-F38EYmQkyFjZRJYF47oJBW7OrGX7bwqDeMJVty5FjcsaP7yxt32w+cx+4unNrLBwfkGTiyDu1S+cHj+/ZL+7gQ==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -7498,7 +7498,7 @@ packages:
 
 snapshots:
 
-  '@antfu/eslint-config@10.0.0(@next/eslint-plugin-next@16.5.3(eslint@10.17.0))(@typescript-eslint/typescript-estree@8.77.0(@typescript/typescript6@6.0.2)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.40)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.17.0))(eslint-plugin-react-refresh@0.5.8(eslint@10.17.0))(eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.0))(eslint@10.17.0)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(tsrs@7.1.0)(typescript@7.1.2)':
+  '@antfu/eslint-config@10.0.0(@next/eslint-plugin-next@16.5.3(eslint@10.17.0))(@typescript-eslint/typescript-estree@8.77.0(@typescript/typescript6@6.0.2)(tsrs@7.1.0)(typescript@7.1.2))(@typescript-eslint/utils@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(@typescript/typescript6@6.0.2)(@vue/compiler-sfc@3.5.40)(eslint-plugin-jsx-a11y@6.10.2(eslint@10.17.0))(eslint-plugin-react-refresh@0.5.8(eslint@10.17.0))(eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.1))(eslint@10.17.0)(oxlint@1.99.0(oxlint-tsgolint@7.1.2000))(ts-declaration-location@1.0.7(@typescript/typescript6@6.0.2))(tsrs@7.1.0)(typescript@7.1.2)':
     dependencies:
       '@antfu/install-pkg': 2.1.0
       '@clack/prompts': 1.9.0
@@ -7531,7 +7531,7 @@ snapshots:
       eslint-plugin-vue: 10.14.0(@stylistic/eslint-plugin@5.10.0(eslint@10.17.0))(@typescript-eslint/parser@8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2))(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0))
       eslint-plugin-yml: 3.10.1(eslint@10.17.0)
       eslint-processor-vue-blocks: 2.0.0(@vue/compiler-sfc@3.5.40)(eslint@10.17.0)
-      globals: 17.15.0
+      globals: 17.15.1
       local-pkg: 1.2.1
       parse-gitignore: 2.0.0
       toml-eslint-parser: 1.0.3
@@ -7541,7 +7541,7 @@ snapshots:
       '@next/eslint-plugin-next': 16.5.3(eslint@10.17.0)
       eslint-plugin-jsx-a11y: 6.10.2(eslint@10.17.0)
       eslint-plugin-react-refresh: 0.5.8(eslint@10.17.0)
-      eslint-plugin-vuejs-accessibility: 2.6.3(eslint@10.17.0)(globals@17.15.0)
+      eslint-plugin-vuejs-accessibility: 2.6.3(eslint@10.17.0)(globals@17.15.1)
     transitivePeerDependencies:
       - '@eslint/json'
       - '@typescript-eslint/typescript-estree'
@@ -8762,10 +8762,10 @@ snapshots:
   '@oxlint/binding-win32-x64-msvc@1.99.0':
     optional: true
 
-  '@oxlint/migrate@1.98.0(patch_hash=d4e90cf3afe4616f5becf025d4031102a06e2ef3958689ba3df8a66214f30386)':
+  '@oxlint/migrate@1.99.0(patch_hash=d4e90cf3afe4616f5becf025d4031102a06e2ef3958689ba3df8a66214f30386)':
     dependencies:
       commander: 15.1.0
-      globals: 17.15.0
+      globals: 17.15.1
       oxc-parser: 0.162.0
       tinyglobby: 0.2.17
 
@@ -11729,7 +11729,7 @@ snapshots:
     dependencies:
       eslint: 10.17.0
 
-  eslint-config-hardcore@50.1.0(f7fbf7592616329d3e73439d4938c07c):
+  eslint-config-hardcore@50.1.0(076d43846a74963a8b4fce9dbc148fa2):
     dependencies:
       '@arthurgeron/eslint-plugin-react-usememo': 2.5.0(eslint@10.17.0)
       '@html-eslint/eslint-plugin': 0.47.1(eslint@10.17.0)
@@ -11787,7 +11787,7 @@ snapshots:
       eslint-plugin-validate-jsx-nesting: 0.1.1(eslint@10.17.0)
       eslint-plugin-vue: 9.33.0(eslint@10.17.0)
       eslint-plugin-vue-scoped-css: 2.12.0(eslint@10.17.0)(vue-eslint-parser@10.5.1(eslint@10.17.0))
-      eslint-plugin-vuejs-accessibility: 2.6.3(eslint@10.17.0)(globals@17.15.0)
+      eslint-plugin-vuejs-accessibility: 2.6.3(eslint@10.17.0)(globals@17.15.1)
       eslint-plugin-yml: 1.19.1(eslint@10.17.0)
       putout: 35.37.1(@typescript/typescript6@6.0.2)(eslint@10.17.0)
       typescript-eslint: 7.18.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)
@@ -11909,7 +11909,7 @@ snapshots:
       eslint-plugin-prettier: 5.5.7(eslint-config-prettier@10.2.0(eslint@10.17.0))(eslint@10.17.0)(prettier@3.10.3)
       eslint-plugin-regexp: 3.3.3(eslint@10.17.0)
       eslint-plugin-unicorn: 81.0.2(@typescript/typescript6@6.0.2)(eslint@10.17.0)
-      globals: 17.15.0
+      globals: 17.15.1
       typescript-eslint: 8.77.0(@typescript/typescript6@6.0.2)(eslint@10.17.0)(tsrs@7.1.0)(typescript@7.1.2)
     optionalDependencies:
       prettier: 3.10.3
@@ -12920,7 +12920,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.17.0
       find-up-simple: 1.0.1
-      globals: 17.15.0
+      globals: 17.15.1
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -12951,7 +12951,7 @@ snapshots:
       entities: 8.1.0
       eslint: 10.17.0
       find-up-simple: 1.0.1
-      globals: 17.15.0
+      globals: 17.15.1
       identifier-regex: 1.1.0
       indent-string: 5.0.0
       is-builtin-module: 5.0.0
@@ -13028,11 +13028,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.0):
+  eslint-plugin-vuejs-accessibility@2.6.3(eslint@10.17.0)(globals@17.15.1):
     dependencies:
       aria-query: 5.3.2
       eslint: 10.17.0
-      globals: 17.15.0
+      globals: 17.15.1
       vue-eslint-parser: 10.5.1(eslint@10.17.0)
     transitivePeerDependencies:
       - supports-color
@@ -13526,7 +13526,7 @@ snapshots:
 
   globals@16.4.0: {}
 
-  globals@17.15.0: {}
+  globals@17.15.1: {}
 
   globalthis@1.0.4:
     dependencies:
