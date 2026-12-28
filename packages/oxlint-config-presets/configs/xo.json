@@ -664,7 +664,7 @@
         "import/no-duplicates": [
           "error",
           {
-            "prefer-inline": true
+            "preferInline": true
           }
         ],
         "import/no-empty-named-blocks": "error",

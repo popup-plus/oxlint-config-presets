@@ -629,7 +629,7 @@
     "import/no-default-export": "off",
     "import/no-named-export": "off",
     "import/no-self-import": "error",
-    "import/no-cycle": "error",
+    "import/no-cycle": ["error", {}],
     "import/no-relative-parent-imports": "off",
     "react/display-name": [
       "off",

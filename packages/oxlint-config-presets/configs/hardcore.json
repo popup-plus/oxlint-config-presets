@@ -262,7 +262,7 @@
     "no-extra-boolean-cast": [
       "error",
       {
-        "enforceForLogicalOperands": true
+        "enforceForInnerExpressions": true
       }
     ],
     "no-unsafe-optional-chaining": [
@@ -446,7 +446,7 @@
       "error",
       {
         "considerQueryString": true,
-        "prefer-inline": true
+        "preferInline": true
       }
     ],
     "unicorn/custom-error-definition": "error",
