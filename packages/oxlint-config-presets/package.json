@@ -35,12 +35,12 @@
     "test": "node --import tsx/esm --test tests/*.test.ts"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^10.0.0",
+    "@antfu/eslint-config": "^11.0.0",
     "@eslint/js": "^10.0.1",
     "@oxlint/migrate": "^1.100.0",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.78.0",
-    "@typescript-eslint/parser": "^8.78.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^10.17.0",
     "eslint-config-airbnb": "^19.0.4",
     "eslint-config-airbnb-base": "^15.0.0",
@@ -66,7 +66,7 @@
     "next": "^16.5.3",
     "oxfmt": "^0.85.0",
     "oxlint": "^1.100.0",
-    "tsx": "^4.23.16"
+    "tsx": "^4.23.18"
   },
   "peerDependencies": {
     "oxlint": ">=0.15.0"
