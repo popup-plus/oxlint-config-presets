@@ -953,12 +953,12 @@ Extracted from `eslint-config-alloy@5.1.2`.
 "./node_modules/oxlint-config-presets/prettier.json"
 ```
 
-Extracted from `eslint-config-prettier@10.2.0`.
+Extracted from `eslint-config-prettier@10.3.0`.
 
 <details>
-<summary>13 rules successfully migrated</summary>
+<summary>14 rules successfully migrated</summary>
 
-`curly`, `no-unexpected-multiline`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`, `vitest/padding-around-after-all-blocks`, `vitest/padding-around-after-each-blocks`, `vitest/padding-around-all`, `vitest/padding-around-before-all-blocks`, `vitest/padding-around-before-each-blocks`, `vitest/padding-around-describe-blocks`, `vitest/padding-around-expect-groups`, `vitest/padding-around-test-blocks`
+`curly`, `no-unexpected-multiline`, `import/newline-after-import`, `unicorn/empty-brace-spaces`, `unicorn/no-nested-ternary`, `unicorn/number-literal-case`, `vitest/padding-around-after-all-blocks`, `vitest/padding-around-after-each-blocks`, `vitest/padding-around-all`, `vitest/padding-around-before-all-blocks`, `vitest/padding-around-before-each-blocks`, `vitest/padding-around-describe-blocks`, `vitest/padding-around-expect-groups`, `vitest/padding-around-test-blocks`
 
 </details>
 
@@ -1462,7 +1462,7 @@ Extracted from `eslint-plugin-react-perf@3.4.0`.
 "./node_modules/oxlint-config-presets/jsdoc/recommended.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1495,7 +1495,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1528,7 +1528,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1561,7 +1561,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-tsdoc-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1594,7 +1594,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1627,7 +1627,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1660,7 +1660,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1693,7 +1693,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/recommended-typescript-flavor-error.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>26 rules successfully migrated</summary>
@@ -1726,7 +1726,7 @@ These rules are enabled but their configuration options were dropped because oxl
 "./node_modules/oxlint-config-presets/jsdoc/default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
@@ -1743,7 +1743,7 @@ Extracted from `eslint-plugin-jsdoc@65.12.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 ### `jsdoc/examples-and-default-expressions.json`
 
@@ -1751,7 +1751,7 @@ Extracted from `eslint-plugin-jsdoc@65.12.0`.
 "./node_modules/oxlint-config-presets/jsdoc/examples-and-default-expressions.json"
 ```
 
-Extracted from `eslint-plugin-jsdoc@65.12.0`.
+Extracted from `eslint-plugin-jsdoc@65.12.1`.
 
 <details>
 <summary>2 rules have no oxlint equivalent</summary>
