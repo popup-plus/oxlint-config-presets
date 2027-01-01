@@ -1,8 +1,9 @@
 {
-  "plugins": ["unicorn", "vitest"],
+  "plugins": ["import", "unicorn", "vitest"],
   "rules": {
     "curly": "off",
     "no-unexpected-multiline": "off",
+    "import/newline-after-import": "off",
     "unicorn/empty-brace-spaces": "off",
     "unicorn/no-nested-ternary": "off",
     "unicorn/number-literal-case": "off",

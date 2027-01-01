@@ -436,12 +436,7 @@
         "allowCallExpression": false
       }
     ],
-    "import/newline-after-import": [
-      "error",
-      {
-        "considerComments": true
-      }
-    ],
+    "import/newline-after-import": "off",
     "import/no-duplicates": [
       "error",
       {
